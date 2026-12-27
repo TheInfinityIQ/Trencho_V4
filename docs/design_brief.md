@@ -1,18 +1,25 @@
 # Design brief
 
-Updated 26 October 2026. Project: Trencho V4; repository: Trencho_V4. The Game Designer directs scope. The [Game Design Document](game_design_document.md) contains the v0.2 gameplay baseline plus the governing [v0.2.1 planning amendment](game_design_document.md#23-project-planning-amendment-v021---25-october-2026). Read [AGENTS.md](../AGENTS.md) and [foundation decisions](foundation.md) for repository and engineering guidance.
+Updated 26 October 2026. Project: Trencho V4; repository: Trencho\_V4. The Game Designer directs scope. The [Game Design Document](file:///C:/Users/dawso/Developer/Trencho_V4/docs/game_design_document.md) contains the v0.2 gameplay baseline plus the governing [v0.2.1 planning amendment](file:///C:/Users/dawso/Developer/Trencho_V4/docs/game_design_document.md#23-project-planning-amendment-v021---25-october-2026). Read [AGENTS.md](file:///C:/Users/dawso/Developer/Trencho_V4/AGENTS.md) and [foundation decisions](file:///C:/Users/dawso/Developer/Trencho_V4/docs/foundation.md) for repository and engineering guidance.
 
 ## Established design scope
 
 Trencho V4 is a logistics management game supplying an autonomous battlefield. The player controls acquisition, rear facilities, staffing, production, training, shipment composition, dispatch and doctrine. The military AI controls organization, equipment issue, operations, tactical movement, engineering and combat. The player must be able to trace battlefield capability and failures back to physical people, supply and industrial decisions.
 
 - Physical continuity: reservations do not move goods; production does not deliver them; HQ stock does not refill a distant unit. People have one identity, location and exclusive duty, competing between labour, training, crew duties and military service.
-- Delegated execution: Commander, Company, Platoon, Squad and individual roles retain distinct responsibilities. Orders travel down, observations and inability reports travel up. Vehicle and service elements use real personnel.
+
+- Delegated execution: Commander, Platoon, Squad and individual roles retain distinct responsibilities. Orders travel down, observations and inability reports travel up. Vehicle and service elements use real personnel.
+
 - Core nodes: acquisition; manpower; production and training; internal logistics; dispatch and transport; HQ logistics; military organization; command and operations; objectives and economy; campaign and progression.
+
 - Campaign: five-position tug-of-war, temporary engagement access and persistent experience/card unlocks.
+
 - Current target includes troop transport, resource transport, technical, cannon-equipped APC carrying one squad plus crew, and tank.
+
 - Engineers build infrastructure, defensive structures and bridges using Building Materials. Explosives supplies mines, demolition and shell manufacture through a simplified common chain.
+
 - Procedural battlefields are 4,000 by 6,000 metres with one-metre tiles and one opposing HQ at each end. Natural terrain must also provide balanced, class-valid access. Rivers, lakes/ponds, forests, rocks, mountains, towns, farms, fields and swamp affect movement and observation.
+
 - No neutral NPCs or third-party battlefield factions in this edition. The GDD also excludes multiplayer, aircraft, boats and other explicitly listed future systems.
 
 ## Proposed gameplay defaults
@@ -27,8 +34,9 @@ Milestones progress from rear economy and people through full procedural world, 
 
 The v0.2.1 amendment corrects sequencing: M3 closes on sustained contested objectives, requisition, retreat and resupply; full HQ outcomes are tested from M5 onward without changing assault eligibility. Early foundation evidence is separated from later casualty, firing and card-unlock integration. All complete final acceptance cases remain required. Each of the four map families needs its own validated full-size fallback.
 
-Gate status is recorded in [design decisions](design_decisions.md). D02's [cover-capacity definition](d02_cover_fairness.md) and D03's [people/capacity contract and matrix](d03_people_capacity.md) are accepted and merged in PR #52 and PR #53 respectively. G10 retains actual final-world validation, and D03's owning issues retain downstream gameplay evidence. D01 presentation/platform/full-map performance remains open. Measured prototypes and independent foundation work may proceed; production world presentation waits for its gate.
+Gate status is recorded in [design decisions](file:///C:/Users/dawso/Developer/Trencho_V4/docs/design_decisions.md). D02's [cover-capacity definition](file:///C:/Users/dawso/Developer/Trencho_V4/docs/d02_cover_fairness.md) and D03's [people/capacity contract and matrix](file:///C:/Users/dawso/Developer/Trencho_V4/docs/d03_people_capacity.md) are accepted and merged in PR \#52 and PR \#53 respectively. G10 retains actual final-world validation, and D03's owning issues retain downstream gameplay evidence. D01 presentation/platform/full-map performance remains open. Measured prototypes and independent foundation work may proceed; production world presentation waits for its gate.
 
 ## Engineering context
 
-Godot 4.7.2 standard edition is pinned; use GDScript by default. The entry scene now hosts the bounded [G02 procurement/receiving fixture](g02_receiving.md), using the [G01 accounting model](g01_identity.md). These review interfaces and their canvas scaling do not settle production world presentation. Compatibility rendering and window dimensions remain reversible bootstrap decisions, and no gameplay architecture, storage format or export target is prescribed by this design. For substantive changes, state the intended behaviour and acceptance criteria, then choose implementation details within [AGENTS.md](../AGENTS.md). Begin with the scoped task in [developer onboarding](developer_onboarding.md).
+Godot 4.7.2 standard edition is pinned; use GDScript by default. The entry scene now hosts the bounded [G02 procurement/receiving fixture](file:///C:/Users/dawso/Developer/Trencho_V4/docs/g02_receiving.md), using the [G01 accounting model](file:///C:/Users/dawso/Developer/Trencho_V4/docs/g01_identity.md). These review interfaces and their canvas scaling do not settle production world presentation. Compatibility rendering and window dimensions remain reversible bootstrap decisions, and no gameplay architecture, storage format or export target is prescribed by this design. For substantive changes, state the intended behaviour and acceptance criteria, then choose implementation details within [AGENTS.md](file:///C:/Users/dawso/Developer/Trencho_V4/AGENTS.md). Begin with the scoped task in [developer onboarding](file:///C:/Users/dawso/Developer/Trencho_V4/docs/developer_onboarding.md).
+
